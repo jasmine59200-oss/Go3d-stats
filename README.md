@@ -1,1 +1,27 @@
-# Go3d-stats
+# GO3D Stats
+
+Tableau de bord gratuit et auto-actualisé pour l'agence de clipping GO3D.
+
+- Collecte horaire via GitHub Actions (`scripts/update_stats.py`)
+- Publication statique via GitHub Pages depuis la racine de `main`
+- Aucun jeton, aucune API payante : pages publiques TikTok `@ymsoo_live` et YouTube `@yms_099`
+- Stats X `@yms_099` figées (87 vues, 0 abonné) : X exige une connexion
+
+## Mise en route après merge
+
+1. Vérifier que GitHub Actions est autorisé sur le dépôt.
+2. Activer GitHub Pages : **Settings → Pages → Deploy from a branch → `main` / `/ (root)`**.
+3. Lancer une première collecte : **Actions → Update GO3D stats → Run workflow**.
+4. Ouvrir `https://jasmine59200-oss.github.io/Go3d-stats/`.
+
+Sur iPhone : Safari → Partager → Sur l'écran d'accueil.
+
+## Local
+
+```bash
+pip install -r requirements.txt
+python3 scripts/update_stats.py
+python3 -m http.server 8080
+```
+
+Les prévisions sont recalculées uniquement à partir de `data/stats_history.json`.

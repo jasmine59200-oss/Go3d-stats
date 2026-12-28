@@ -1,0 +1,3616 @@
+[
+ {
+  "ts": "2026-12-27T00:22:25+07:00",
+  "maj": "27/12/2026 00:22 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 31,
+  "tiktok_videos_compte": 8,
+  "totaux": {
+   "vues": 3,
+   "likes": 0,
+   "engagement_moyen": 0.0
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 3
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 0
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T03:07:22+07:00",
+  "maj": "27/12/2026 03:07 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 32,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 220,
+   "likes": 1,
+   "engagement_moyen": 0.45
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 127
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 73
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 56,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.79,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 20,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 71,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 73,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T09:38:36+07:00",
+  "maj": "27/12/2026 09:38 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 35,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 740,
+   "likes": 4,
+   "engagement_moyen": 0.54
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 413
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 252
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 302,
+    "likes": 3,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.99,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 75,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 100,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 252,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.4,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 11,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T12:34:11+07:00",
+  "maj": "27/12/2026 12:34 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 35,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 833,
+   "likes": 4,
+   "engagement_moyen": 0.48
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 447
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 307
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 302,
+    "likes": 3,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.99,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 129,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": {
+     "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+     "statut": "soumis",
+     "date": "2026-12-27T11:38+07:00"
+    }
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 307,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.33,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 16,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T12:36:16+07:00",
+  "maj": "27/12/2026 12:36 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 35,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 835,
+   "likes": 4,
+   "engagement_moyen": 0.48
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 449
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 307
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 302,
+    "likes": 3,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.99,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 130,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 307,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.33,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 16,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T13:02:21+07:00",
+  "maj": "27/12/2026 13:02 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 854,
+   "likes": 5,
+   "engagement_moyen": 0.59
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 459
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 316
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 303,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.32,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 138,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 316,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.32,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 18,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T14:17:12+07:00",
+  "maj": "27/12/2026 14:17 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 873,
+   "likes": 5,
+   "engagement_moyen": 0.57
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 475
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 319
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 303,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.32,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 152,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 319,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 19,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T14:57:09+07:00",
+  "maj": "27/12/2026 14:57 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 882,
+   "likes": 5,
+   "engagement_moyen": 0.57
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 484
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 319
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 303,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.32,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 157,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 319,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 23,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T17:53:28+07:00",
+  "maj": "27/12/2026 17:53 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 917,
+   "likes": 5,
+   "engagement_moyen": 0.55
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 515
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 320
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 306,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 82,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 172,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 320,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 36,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T17:54:13+07:00",
+  "maj": "27/12/2026 17:54 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 10,
+  "totaux": {
+   "vues": 917,
+   "likes": 5,
+   "engagement_moyen": 0.55
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 515
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 320
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 306,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 82,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 172,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 320,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 36,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T17:54:36+07:00",
+  "maj": "27/12/2026 17:54 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 917,
+   "likes": 5,
+   "engagement_moyen": 0.55
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 515
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 320
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 306,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 82,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 172,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 320,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 36,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T20:53:39+07:00",
+  "maj": "27/12/2026 20:53 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 12,
+  "totaux": {
+   "vues": 955,
+   "likes": 5,
+   "engagement_moyen": 0.52
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 551
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 320
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 308,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.3,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 84,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 191,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 320,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 45,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 5,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T22:33:45+07:00",
+  "maj": "27/12/2026 22:33 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 16,
+  "totaux": {
+   "vues": 1035,
+   "likes": 6,
+   "engagement_moyen": 0.58
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 627
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 323
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 85,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 195,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.51,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 323,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 54,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 69,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-27T23:58:36+07:00",
+  "maj": "27/12/2026 23:58 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 6,
+   "youtube": null
+  },
+  "tiktok_jaime_total": 36,
+  "tiktok_videos_compte": 16,
+  "totaux": {
+   "vues": 1060,
+   "likes": 6,
+   "engagement_moyen": 0.57
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 651
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 324
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 85,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 199,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.5,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 324,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 65,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 76,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   }
+  ],
+  "notes": [
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T02:19:47+07:00",
+  "maj": "28/12/2026 02:19 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1186,
+   "likes": 6,
+   "engagement_moyen": 0.51
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 676
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 325
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 86,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 219,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.46,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 325,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 67,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 14,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 85,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T03:13:13+07:00",
+  "maj": "28/12/2026 03:13 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1111,
+   "likes": 6,
+   "engagement_moyen": 0.54
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 678
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 327
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 86,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 223,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 327,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.31,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 67,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 79,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 20,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T04:14:22+07:00",
+  "maj": "28/12/2026 04:14 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1304,
+   "likes": 6,
+   "engagement_moyen": 0.46
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 681
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 330
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 86,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 223,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 330,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.3,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 68,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 80,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 62,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 145,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T04:16:20+07:00",
+  "maj": "28/12/2026 04:16 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1313,
+   "likes": 6,
+   "engagement_moyen": 0.46
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 681
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 330
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 86,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 223,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 330,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.3,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 68,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 80,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 71,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 145,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T04:17:31+07:00",
+  "maj": "28/12/2026 04:17 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1317,
+   "likes": 6,
+   "engagement_moyen": 0.46
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 681
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 330
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 1,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 86,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 223,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 330,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.3,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 68,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 80,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 75,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 145,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T05:09:22+07:00",
+  "maj": "28/12/2026 05:09 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1407,
+   "likes": 10,
+   "engagement_moyen": 0.71
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 685
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 335
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 86,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 223,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 335,
+    "likes": 2,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.6,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 70,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 81,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 141,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.71,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 160,
+    "likes": 2,
+    "comm": null,
+    "partages": null,
+    "engagement": 1.25,
+    "statut_campagne": "Publié · soumission non confirmée"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-28T18:00:44+07:00",
+  "maj": "28/12/2026 18:00 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": null,
+   "youtube": null
+  },
+  "tiktok_jaime_total": null,
+  "tiktok_videos_compte": null,
+  "totaux": {
+   "vues": 1867,
+   "likes": 13,
+   "engagement_moyen": 0.7
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 756
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 346
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@remake4play/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 310,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663081615789319",
+    "campagne": null,
+    "vues": 87,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 224,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 346,
+    "likes": 2,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.58,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 99,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 121,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.83,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724039257995693313",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 161,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.62,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=8M_iOkW8tS0",
+    "campagne": "aucune (contenu ROB RUN pour followers, gameplay officiel Kefir approuvé par l'utilisateur)",
+    "vues": 374,
+    "likes": 3,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.8,
+    "statut_campagne": "Publié · soumission non confirmée"
+   },
+   {
+    "clip": "robrun_user_001",
+    "plateforme": "TikTok",
+    "url": "https://tiktok.com/@remake4play/video/7724122572333370645",
+    "campagne": null,
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "robrun_user_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/watch?v=GjdIuV7Hik0",
+    "campagne": null,
+    "vues": 143,
+    "likes": 1,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.7,
+    "statut_campagne": "Hors campagne"
+   }
+  ],
+  "notes": [
+   "Abonnés TikTok : non lisibles cette fois.",
+   "Abonnés YouTube : compteur non affiché publiquement.",
+   "Commentaires YouTube : non disponibles publiquement.",
+   "Buffer : stats par post rafraîchies 1 fois par jour, non utilisées quand la page publique répond."
+  ]
+ },
+ {
+  "ts": "2026-12-29T04:31:40+07:00",
+  "maj": "29/12/2026 04:31 (heure de Bangkok)",
+  "abonnes": {
+   "tiktok": 7,
+   "youtube": 1,
+   "x": 0
+  },
+  "tiktok_jaime_total": 42,
+  "tiktok_videos_compte": 14,
+  "totaux": {
+   "vues": 3287,
+   "likes": 47,
+   "engagement_moyen": 1.45
+  },
+  "gains": {
+   "foltyn": {
+    "campagne": "GTA 6 x Foltyn",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 968
+   },
+   "caylus": {
+    "campagne": "CAYLUS GTA 6",
+    "gain_estime_usd": 0.0,
+    "posts_eligibles": 0,
+    "vues_campagne": 347
+   }
+  },
+  "posts": [
+   {
+    "clip": "foltyn_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723660394631482642",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 310,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.29,
+    "statut": "ok",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/bW6-6JvghPE",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 2,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.0,
+    "statut": "ok",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723663081615789319",
+    "campagne": null,
+    "vues": 87,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723663321743805697",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 224,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.45,
+    "statut": "ok",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/LjoUPBVNNoI",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "0 vue",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "caylus_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723663362818641173",
+    "campagne": "CAYLUS GTA 6",
+    "vues": 347,
+    "likes": 2,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.58,
+    "statut": "ok",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723705072978267400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 123,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.0,
+    "statut": "ok",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_003_v2",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723997677192482056",
+    "campagne": null,
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "supprimé",
+    "statut_campagne": "Programmé"
+   },
+   {
+    "clip": "foltyn_004",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723952618636135698",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": 309,
+    "likes": 3,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.97,
+    "statut": "ok",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_005",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723968039653330194",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "supprimé",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_006",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723994968540351750",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "supprimé",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_007",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723997660247493906",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "supprimé",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "foltyn_008",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7723997671031131400",
+    "campagne": "GTA 6 x Foltyn",
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "supprimé",
+    "statut_campagne": "Soumis · en attente"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7724039257995693313",
+    "campagne": null,
+    "vues": 296,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 0.34,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "robrun_tuto_002",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/8M_iOkW8tS0",
+    "campagne": null,
+    "vues": 404,
+    "likes": 4,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.99,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "robrun_user_001",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7724122572333370645",
+    "campagne": null,
+    "vues": null,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "supprimé",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "robrun_user_001",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/GjdIuV7Hik0",
+    "campagne": null,
+    "vues": 134,
+    "likes": 1,
+    "comm": null,
+    "partages": null,
+    "engagement": 0.75,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "robrun_user_001",
+    "plateforme": "X",
+    "url": "https://twitter.com/yms_099/status/2137323386053218656",
+    "campagne": null,
+    "vues": 87,
+    "likes": null,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "statique",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7724469501554609426",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7724469501554609426",
+    "campagne": null,
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut": "0 vue",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7724058756488695060",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7724058756488695060",
+    "campagne": null,
+    "vues": 0,
+    "likes": 0,
+    "comm": 0,
+    "partages": 0,
+    "engagement": null,
+    "statut": "0 vue",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7710712339602869525",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7710712339602869525",
+    "campagne": null,
+    "vues": 100,
+    "likes": 5,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 5.0,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7710706534522555669",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7710706534522555669",
+    "campagne": null,
+    "vues": 107,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 3.74,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7677997374924410133",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7677997374924410133",
+    "campagne": null,
+    "vues": 91,
+    "likes": 4,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 4.4,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7677986869455490325",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7677986869455490325",
+    "campagne": null,
+    "vues": 91,
+    "likes": 1,
+    "comm": 0,
+    "partages": 0,
+    "engagement": 1.1,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "tt_7672662177580436757",
+    "plateforme": "TikTok",
+    "url": "https://www.tiktok.com/@ymsoo_live/video/7672662177580436757",
+    "campagne": null,
+    "vues": 662,
+    "likes": 17,
+    "comm": 2,
+    "partages": 0,
+    "engagement": 2.87,
+    "statut": "ok",
+    "statut_campagne": "Hors campagne"
+   },
+   {
+    "clip": "yt_bnNIQb-4cek",
+    "plateforme": "YouTube",
+    "url": "https://www.youtube.com/shorts/bnNIQb-4cek",
+    "campagne": null,
+    "vues": 0,
+    "likes": 0,
+    "comm": null,
+    "partages": null,
+    "engagement": null,
+    "statut": "0 vue",
+    "statut_campagne": "Hors campagne"
+   }
+  ],
+  "notes": [
+   "Vidéos TikTok supprimées : foltyn_003_v2 · TikTok, foltyn_005 · TikTok, foltyn_006 · TikTok, foltyn_007 · TikTok, foltyn_008 · TikTok, robrun_user_001 · TikTok.",
+   "Stats X statiques : le dernier relevé connu est 87 vues et 0 abonné. Les statistiques X nécessitent une connexion et ne sont pas mises à jour automatiquement.",
+   "Compte TikTok suivi : @ymsoo_live (Yms_stream). Ancien identifiant @remake4play."
+  ]
+ }
+]
