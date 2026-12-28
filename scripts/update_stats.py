@@ -1,11 +1,14 @@
 #!/usr/bin/env python3
-"""GO3D hourly stats collector and forecast builder.
+"""GO3D near-real-time stats collector and forecast builder.
 
-Scrapes public TikTok (@ymsoo_live) and YouTube (@yms_099) pages, appends a
-timestamped snapshot (Asia/Bangkok), recalculates forecasts from real history,
-and writes data/data.json for the GitHub Pages dashboard.
+Scrapes public TikTok (@ymsoo_live) and YouTube (@yms_099) pages every few
+minutes, appends a timestamped snapshot (Asia/Bangkok) when numbers change,
+recalculates forecasts from real history, and writes data/data.json for the
+GitHub Pages dashboard.
 
-Unknown metrics stay null. Forecasts are derived only from stats_history.json.
+Unknown metrics stay null. On a partial TikTok or YouTube failure, last known
+values are kept. Files are rewritten only when collected data actually changes.
+Forecasts are derived only from stats_history.json.
 X @yms_099 stays a static snapshot: public X stats require login.
 """
 from __future__ import annotations
@@ -56,7 +59,11 @@ FRAIS = 0.10
 SEUIL_MIN_USD = 30.0
 SEUIL_VUES = int(SEUIL_MIN_USD / TAUX * 1000)  # 20 000
 LIVE_GOAL = 50
-HISTORY_CAP = 500
+HISTORY_CAP = 1000
+JOB_BUDGET_SEC = 180
+FETCH_TIMEOUT = 15
+YTDLP_TIMEOUT = 25
+DEADLINE = None
 
 YTDLP = shutil.which("yt-dlp") or os.path.expanduser("~/.local/bin/yt-dlp")
 if not os.path.exists(YTDLP):
@@ -146,6 +153,16 @@ def now_bkk():
     return datetime.now(TZ)
 
 
+def time_left():
+    if DEADLINE is None:
+        return JOB_BUDGET_SEC
+    return DEADLINE - time.time()
+
+
+def budget_ok(needed=8):
+    return time_left() > needed
+
+
 def load_json(path, default):
     try:
         with open(path, encoding="utf-8") as f:
@@ -200,7 +217,10 @@ def parse_compact(s):
         return None
 
 
-def fetch(url, timeout=40):
+def fetch(url, timeout=FETCH_TIMEOUT):
+    if not budget_ok(4):
+        return ""
+    timeout = max(4, min(timeout, int(time_left()) - 1))
     req = urllib.request.Request(
         url,
         headers={
@@ -227,13 +247,13 @@ def run(cmd, timeout=120):
 
 
 def ytdlp_json(url, flat=False):
-    if not YTDLP:
+    if not YTDLP or not budget_ok(YTDLP_TIMEOUT):
         return None
     cmd = [YTDLP, "-J", "--skip-download", "--no-warnings"]
     if flat:
         cmd.append("--flat-playlist")
     cmd.append(url)
-    code, out, _err = run(cmd, timeout=90)
+    code, out, _err = run(cmd, timeout=min(YTDLP_TIMEOUT, max(8, int(time_left()) - 1)))
     if code != 0 or not out.strip():
         return None
     try:
@@ -1058,6 +1078,172 @@ def build_previsions(hist, stats, videos, now):
     }
 
 
+def video_lookup_key(row):
+    plat = row.get("plateforme")
+    url = row.get("url") or ""
+    if plat == "TikTok":
+        vid = tiktok_id(url)
+        if vid:
+            return ("TikTok", vid)
+    if plat == "YouTube":
+        vid = youtube_id(url)
+        if vid:
+            return ("YouTube", vid)
+    return (plat, row.get("clip"), url)
+
+
+def previous_video_map(page):
+    out = {}
+    for row in (page or {}).get("videos") or []:
+        if row.get("statut") == "programmé":
+            continue
+        key = video_lookup_key(row)
+        if key:
+            out[key] = row
+        clip_key = (row.get("plateforme"), row.get("clip"))
+        out.setdefault(clip_key, row)
+    return out
+
+
+def fill_missing(current, previous):
+    if current is None and previous is not None:
+        return previous, True
+    return current, False
+
+
+def restore_profile(profile, prev_stats, notes):
+    prev_tt = (prev_stats or {}).get("tiktok") or {}
+    kept = False
+    profile["abonnes"], used = fill_missing(profile.get("abonnes"), prev_tt.get("abonnes"))
+    kept = kept or used
+    profile["jaime"], used = fill_missing(profile.get("jaime"), prev_tt.get("jaime"))
+    kept = kept or used
+    profile["videos_compte"], used = fill_missing(profile.get("videos_compte"), prev_tt.get("videos"))
+    kept = kept or used
+    if not profile.get("display") and prev_tt.get("display"):
+        profile["display"] = prev_tt.get("display")
+    if kept:
+        notes.append("TikTok partiellement illisible : dernières valeurs de profil conservées.")
+    return profile
+
+
+def restore_youtube(yt, prev_stats, prev_videos, notes):
+    prev_yt = (prev_stats or {}).get("youtube") or {}
+    kept = False
+    yt["abonnes"], used = fill_missing(yt.get("abonnes"), prev_yt.get("abonnes"))
+    kept = kept or used
+    yt["vues_chaine"], used = fill_missing(yt.get("vues_chaine"), prev_yt.get("vues_chaine"))
+    kept = kept or used
+    if not yt.get("ids"):
+        ids = []
+        listing = dict(yt.get("listing") or {})
+        for row in prev_videos or []:
+            if row.get("plateforme") != "YouTube" or row.get("statut") == "programmé":
+                continue
+            vid = youtube_id(row.get("url"))
+            if vid and vid not in ids:
+                ids.append(vid)
+                listing.setdefault(vid, {"id": vid, "title": row.get("titre")})
+        if ids:
+            yt["ids"] = ids
+            yt["listing"] = listing
+            kept = True
+    if kept:
+        notes.append("YouTube partiellement illisible : dernières valeurs de chaîne conservées.")
+    return yt
+
+
+def restore_listing(profile, prev_videos, notes):
+    listing = dict(profile.get("listing") or {})
+    if listing:
+        return profile
+    restored = 0
+    for row in prev_videos or []:
+        if row.get("plateforme") != "TikTok" or row.get("statut") == "programmé":
+            continue
+        vid = tiktok_id(row.get("url"))
+        if not vid or vid in listing:
+            continue
+        listing[vid] = {
+            "id": vid,
+            "url": row.get("url"),
+            "titre": row.get("titre"),
+            "vues": row.get("vues"),
+            "likes": row.get("likes"),
+            "comm": row.get("comm"),
+            "partages": row.get("partages"),
+            "statut": row.get("statut") or "ok",
+        }
+        restored += 1
+    if restored:
+        profile["listing"] = listing
+        notes.append("Liste TikTok indisponible : vidéos déjà connues conservées.")
+    return profile
+
+
+def restore_video_stats(st, prev_row):
+    if not prev_row:
+        return st, False
+    statut = st.get("statut") or "illisible"
+    if statut == "supprimé":
+        return st, False
+    if prev_row.get("statut") == "supprimé" and statut == "illisible":
+        restored = dict(st)
+        restored["statut"] = "supprimé"
+        restored["vues"] = None
+        restored["likes"] = None
+        restored["comm"] = None
+        restored["partages"] = None
+        restored["titre"] = restored.get("titre") or prev_row.get("titre")
+        return restored, True
+    unread = statut == "illisible" or (
+        st.get("vues") is None and statut not in {"0 vue", "statique", "programmé"}
+    )
+    if not unread:
+        if not st.get("titre") and prev_row.get("titre"):
+            st = dict(st)
+            st["titre"] = prev_row.get("titre")
+        return st, False
+    restored = dict(st)
+    restored["vues"] = prev_row.get("vues")
+    restored["likes"] = prev_row.get("likes")
+    restored["comm"] = prev_row.get("comm")
+    restored["partages"] = prev_row.get("partages")
+    restored["titre"] = restored.get("titre") or prev_row.get("titre")
+    restored["url"] = restored.get("url") or prev_row.get("url")
+    prev_statut = prev_row.get("statut")
+    if prev_statut in {"ok", "0 vue", "statique", "supprimé"}:
+        restored["statut"] = prev_statut
+    elif restored.get("vues") == 0:
+        restored["statut"] = "0 vue"
+    elif restored.get("vues") is not None:
+        restored["statut"] = "ok"
+    return restored, True
+
+
+def comparable_payload(page):
+    videos = []
+    for row in (page or {}).get("videos") or []:
+        videos.append(
+            {
+                "clip": row.get("clip"),
+                "plateforme": row.get("plateforme"),
+                "url": row.get("url"),
+                "campagne": row.get("campagne"),
+                "vues": row.get("vues"),
+                "likes": row.get("likes"),
+                "comm": row.get("comm"),
+                "partages": row.get("partages"),
+                "statut": row.get("statut"),
+                "statut_campagne": row.get("statut_campagne"),
+                "gain_estime_usd": row.get("gain_estime_usd"),
+            }
+        )
+    stats = dict((page or {}).get("stats") or {})
+    stats.pop("notes", None)
+    return {"stats": stats, "videos": videos}
+
+
 def rewrite_sources_handles(sources):
     changed = False
     text = json.dumps(sources, ensure_ascii=False)
@@ -1071,6 +1257,8 @@ def rewrite_sources_handles(sources):
 
 
 def main():
+    global DEADLINE
+    DEADLINE = time.time() + JOB_BUDGET_SEC
     now = now_bkk()
     notes = []
     sources = load_json(SOURCES, [])
@@ -1083,9 +1271,18 @@ def main():
     hist = load_json(HISTORY, [])
     if not isinstance(hist, list):
         hist = []
+    previous = load_json(OUT, {})
+    if not isinstance(previous, dict):
+        previous = {}
+    prev_stats = previous.get("stats") or {}
+    prev_videos = previous.get("videos") or []
+    prev_map = previous_video_map(previous)
 
     profile = tiktok_profile()
     yt = youtube_channel()
+    profile = restore_profile(profile, prev_stats, notes)
+    profile = restore_listing(profile, prev_videos, notes)
+    yt = restore_youtube(yt, prev_stats, prev_videos, notes)
     posts = collect_posts(sources)
 
     known_tt = {tiktok_id(p["url"]) for p in posts if p["plateforme"] == "TikTok"}
@@ -1116,15 +1313,57 @@ def main():
             )
             known_yt.add(vid)
 
+    seen_prev = {(p["plateforme"], tiktok_id(p["url"]) or youtube_id(p["url"]) or p["url"]) for p in posts}
+    for row in prev_videos:
+        if row.get("statut") == "programmé" or not row.get("url"):
+            continue
+        ident = (row.get("plateforme"), tiktok_id(row.get("url")) or youtube_id(row.get("url")) or row.get("url"))
+        if ident in seen_prev:
+            continue
+        posts.append(
+            {
+                "clip": row.get("clip"),
+                "plateforme": row.get("plateforme"),
+                "url": row.get("url"),
+                "campagne": row.get("campagne"),
+                "source": {"clip": row.get("clip"), "sujet": row.get("titre")},
+            }
+        )
+        seen_prev.add(ident)
+
     rows = []
+    kept_videos = 0
     for i, p in enumerate(posts):
+        prev_row = prev_map.get(video_lookup_key(p)) or prev_map.get((p["plateforme"], p["clip"]))
         if p["plateforme"] == "TikTok":
             vid = tiktok_id(p["url"])
-            st = tiktok_video(p["url"], profile["listing"].get(vid) if vid else None)
-            time.sleep(0.15)
+            if budget_ok(6):
+                st = tiktok_video(p["url"], profile["listing"].get(vid) if vid else None)
+                time.sleep(0.12)
+            else:
+                st = {
+                    "vues": None,
+                    "likes": None,
+                    "comm": None,
+                    "partages": None,
+                    "statut": "illisible",
+                    "titre": None,
+                    "url": p["url"],
+                }
         elif p["plateforme"] == "YouTube":
-            st = youtube_video(p["url"])
-            time.sleep(0.1)
+            if budget_ok(6):
+                st = youtube_video(p["url"])
+                time.sleep(0.08)
+            else:
+                st = {
+                    "vues": None,
+                    "likes": None,
+                    "comm": None,
+                    "partages": None,
+                    "statut": "illisible",
+                    "titre": None,
+                    "url": p["url"],
+                }
         else:
             st = {
                 "vues": X_STATIC["vues"] if p["clip"] == "robrun_user_001" else None,
@@ -1135,6 +1374,9 @@ def main():
                 "titre": None,
                 "url": p["url"],
             }
+        st, kept = restore_video_stats(st, prev_row)
+        if kept:
+            kept_videos += 1
         statut = st.get("statut") or "illisible"
         campagne = p.get("campagne")
         row = {
@@ -1203,6 +1445,10 @@ def main():
         }
     gains_total = round(sum(v["gain_estime_usd"] for v in gains.values()), 2)
 
+    if kept_videos:
+        notes.append(
+            f"{kept_videos} vidéo(s) illisible(s) cette fois : dernières valeurs connues conservées."
+        )
     if profile["abonnes"] is None:
         notes.append("Abonnés TikTok : non lisibles cette fois.")
     if yt["abonnes"] is None:
@@ -1305,11 +1551,17 @@ def main():
         ],
     }
 
+    if previous and comparable_payload(previous) == comparable_payload(page):
+        if src_changed:
+            dump_json(SOURCES, sources)
+        print(json.dumps({"ok": True, "changed": False, "maj": previous.get("maj"), "videos": len(videos), "vues": vues_tot}, ensure_ascii=False))
+        return 0
+
     dump_json(HISTORY, hist)
     dump_json(OUT, page)
     if src_changed:
         dump_json(SOURCES, sources)
-    print(json.dumps({"ok": True, "maj": page["maj"], "videos": len(videos), "vues": vues_tot}, ensure_ascii=False))
+    print(json.dumps({"ok": True, "changed": True, "maj": page["maj"], "videos": len(videos), "vues": vues_tot}, ensure_ascii=False))
     return 0
 
 

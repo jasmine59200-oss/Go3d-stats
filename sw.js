@@ -1,5 +1,9 @@
-const CACHE = "go3d-stats-v2";
+const CACHE = "go3d-stats-v3";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png"];
+
+function isDataJson(url) {
+  return url.pathname.includes("/data/") && url.pathname.endsWith(".json");
+}
 
 self.addEventListener("install", (event) => {
   event.waitUntil(caches.open(CACHE).then((cache) => cache.addAll(SHELL)).then(() => self.skipWaiting()));
@@ -13,9 +17,18 @@ self.addEventListener("activate", (event) => {
 
 self.addEventListener("fetch", (event) => {
   const url = new URL(event.request.url);
-  const networkFirst = url.pathname.endsWith("/data/data.json")
-    || url.pathname.includes("/data/")
-    || url.pathname.endsWith("/")
+  if (isDataJson(url)) {
+    event.respondWith(
+      fetch(event.request, { cache: "no-store" }).then((res) => res).catch(() => {
+        return new Response(JSON.stringify({ error: "offline" }), {
+          status: 503,
+          headers: { "Content-Type": "application/json", "Cache-Control": "no-store" },
+        });
+      })
+    );
+    return;
+  }
+  const networkFirst = url.pathname.endsWith("/")
     || url.pathname.endsWith("/index.html")
     || url.pathname.endsWith("/sw.js");
   if (networkFirst) {

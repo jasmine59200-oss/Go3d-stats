@@ -2,10 +2,12 @@
 
 Tableau de bord gratuit et auto-actualisé pour l'agence de clipping GO3D.
 
-- Collecte horaire via GitHub Actions (`scripts/update_stats.py`)
+- Collecte automatique toutes les 5 minutes via GitHub Actions (`scripts/update_stats.py`)
+- Le tableau de bord recharge `data/*.json` toutes les 60 secondes, sans rechargement manuel
 - Publication statique via GitHub Pages depuis la racine de `main`
 - Aucun jeton, aucune API payante : pages publiques TikTok `@ymsoo_live` et YouTube `@yms_099`
 - Stats X `@yms_099` figées (87 vues, 0 abonné) : X exige une connexion
+- En cas de limite TikTok ou YouTube, les dernières valeurs connues sont conservées et un commit n'est créé que si les chiffres changent
 
 ## Mise en route après merge
 
