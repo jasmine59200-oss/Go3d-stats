@@ -3,6 +3,7 @@ name: Update GO3D stats
 on:
   schedule:
     - cron: "*/5 * * * *"
+    - cron: "0 * * * *"
   workflow_dispatch:
 
 permissions:
@@ -15,10 +16,12 @@ concurrency:
 jobs:
   update:
     runs-on: ubuntu-latest
-    timeout-minutes: 4
+    timeout-minutes: 355
     steps:
       - name: Checkout
         uses: actions/checkout@v4
+        with:
+          ref: main
 
       - name: Set up Python
         uses: actions/setup-python@v5
@@ -28,18 +31,67 @@ jobs:
       - name: Install dependencies
         run: pip install -r requirements.txt
 
-      - name: Collect stats and forecasts
-        run: python3 scripts/update_stats.py
-
-      - name: Commit data if changed
+      - name: Collect every 5 minutes for ~5h50
         run: |
+          set +e
+          set -uo pipefail
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add data/
-          if git diff --cached --quiet; then
-            echo "No data changes"
-            exit 0
-          fi
-          git commit -m "chore: update GO3D stats"
-          git pull --rebase origin main
-          git push origin HEAD:main
+
+          LOOP_SECONDS=$((5 * 3600 + 50 * 60))
+          END=$((SECONDS + LOOP_SECONDS))
+          ITER=0
+
+          commit_and_push() {
+            git add data/
+            if git diff --cached --quiet; then
+              echo "No data changes"
+              return 0
+            fi
+            git commit -m "chore: update GO3D stats"
+            local attempt=1
+            while [ "$attempt" -le 4 ]; do
+              if git pull --rebase origin main && git push origin HEAD:main; then
+                return 0
+              fi
+              echo "Push attempt ${attempt} failed"
+              git rebase --abort >/dev/null 2>&1 || true
+              sleep $((attempt * 4))
+              attempt=$((attempt + 1))
+            done
+            echo "Push failed after retries; loop continues"
+            return 0
+          }
+
+          while [ "$SECONDS" -lt "$END" ]; do
+            ITER=$((ITER + 1))
+            START=$SECONDS
+            echo "=== collect iteration ${ITER} at $(date -u +%FT%TZ) ==="
+            if python3 scripts/update_stats.py; then
+              commit_and_push || echo "Commit/push step failed; loop continues"
+            else
+              echo "Collect failed; keeping last known data and continuing loop"
+              git reset HEAD -- data/ >/dev/null 2>&1 || true
+              git checkout -- data/ >/dev/null 2>&1 || true
+            fi
+
+            NOW=$SECONDS
+            if [ "$NOW" -ge "$END" ]; then
+              break
+            fi
+            ELAPSED=$((NOW - START))
+            WAIT=$((300 - ELAPSED))
+            REMAIN=$((END - NOW))
+            if [ "$WAIT" -lt 0 ]; then
+              WAIT=0
+            fi
+            if [ "$WAIT" -gt "$REMAIN" ]; then
+              WAIT=$REMAIN
+            fi
+            if [ "$WAIT" -gt 0 ]; then
+              echo "Sleeping ${WAIT}s until next collect"
+              sleep "$WAIT"
+            fi
+          done
+
+          echo "Loop finished after ${ITER} iteration(s)"
