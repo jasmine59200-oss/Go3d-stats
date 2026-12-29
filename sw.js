@@ -1,8 +1,13 @@
-const CACHE = "go3d-stats-v3";
+const CACHE = "go3d-stats-v4";
 const SHELL = ["./", "./index.html", "./manifest.json", "./icons/icon-192.png", "./icons/icon-512.png"];
 
 function isDataJson(url) {
-  return url.pathname.includes("/data/") && url.pathname.endsWith(".json");
+  const localData = url.pathname.includes("/data/") && url.pathname.endsWith(".json");
+  const rawGithubData = url.hostname === "raw.githubusercontent.com"
+    && url.pathname.includes("/Go3d-stats/")
+    && url.pathname.includes("/data/")
+    && url.pathname.endsWith(".json");
+  return localData || rawGithubData;
 }
 
 self.addEventListener("install", (event) => {

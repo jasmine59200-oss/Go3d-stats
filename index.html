@@ -151,7 +151,8 @@
 
   <script>
     const POLL_MS = 60000;
-    const DATA_FILES = ["./data/data.json", "./data/stats_history.json", "./data/stats_campagnes.json", "./data/sources.json"];
+    const RAW_DATA_BASE = "https://raw.githubusercontent.com/jasmine59200-oss/Go3d-stats/main/data/";
+    const DATA_FILES = ["data.json", "stats_history.json", "stats_campagnes.json", "sources.json"];
     const state = { data: null, filter: "tous", error: null, refreshed: false, loading: false, lastPoll: null, pollTimer: null };
 
     function esc(v) {
@@ -190,9 +191,21 @@
     }
 
     async function fetchJson(url) {
-      const res = await fetch(bust(url), { cache: "no-store" });
+      const res = await fetch(bust(url), { cache: "no-store", mode: "cors" });
       if (!res.ok) throw new Error("HTTP " + res.status);
-      return res.json();
+      return JSON.parse(await res.text());
+    }
+
+    async function fetchDataFile(name) {
+      try {
+        return await fetchJson(RAW_DATA_BASE + name);
+      } catch (rawErr) {
+        try {
+          return await fetchJson("./data/" + name);
+        } catch (localErr) {
+          throw rawErr;
+        }
+      }
     }
 
     async function loadData(opts) {
@@ -202,8 +215,8 @@
       state.error = null;
       if (!silent) document.getElementById("maj").textContent = "Actualisation…";
       try {
-        const pages = await Promise.all(DATA_FILES.map((url) => fetchJson(url).catch((err) => {
-          if (url.endsWith("/data.json") || url.endsWith("data.json")) throw err;
+        const pages = await Promise.all(DATA_FILES.map((name) => fetchDataFile(name).catch((err) => {
+          if (name === "data.json") throw err;
           return null;
         })));
         state.data = pages[0];
