@@ -1,6 +1,6 @@
 {
- "maj": "30/12/2026 07:22 (heure de Bangkok)",
- "ts": "2026-12-30T07:22:34+07:00",
+ "maj": "30/12/2026 08:29 (heure de Bangkok)",
+ "ts": "2026-12-30T08:29:14+07:00",
  "fuseau": "Asia/Bangkok (UTC+7)",
  "stats": {
   "tiktok": {
@@ -10,8 +10,8 @@
    "abonnes": 7,
    "objectif_live": 50,
    "progression_live_pct": 14.0,
-   "vues": 3189,
-   "jaime": 49,
+   "vues": 3192,
+   "jaime": 50,
    "videos": 13
   },
   "youtube": {
@@ -53,9 +53,9 @@
    }
   },
   "totaux": {
-   "vues": 4048,
-   "likes": 55,
-   "engagement_moyen": 1.38
+   "vues": 4051,
+   "likes": 56,
+   "engagement_moyen": 1.4
   },
   "notes": [
    "Vidéos TikTok supprimées : foltyn_003_v2 · TikTok, foltyn_005 · TikTok, foltyn_006 · TikTok, foltyn_007 · TikTok, foltyn_008 · TikTok, robrun_user_001 · TikTok, tt_7724058756488695060 · TikTok.",
@@ -291,16 +291,16 @@
    "plateforme": "TikTok",
    "url": "https://www.tiktok.com/@ymsoo_live/video/7724039257995693313",
    "campagne": null,
-   "vues": 344,
-   "likes": 2,
+   "vues": 347,
+   "likes": 3,
    "comm": 0,
    "partages": 0,
-   "engagement": 0.58,
+   "engagement": 0.86,
    "statut": "ok",
    "statut_campagne": "Hors campagne",
    "gain_estime_usd": 0.0,
    "date": "2026-12-28T00:37:12+07:00",
-   "vues_affichees": 344
+   "vues_affichees": 347
   },
   {
    "clip": "robrun_tuto_002",
@@ -690,21 +690,21 @@
   }
  ],
  "previsions": {
-  "calcule_le": "2026-12-30T07:22:34+07:00",
+  "calcule_le": "2026-12-30T08:29:14+07:00",
   "source": "stats_history.json (rythmes réels, aucun chiffre inventé)",
-  "abonnes_tiktok_par_jour": 0.304,
-  "vues_par_jour": 805.9,
-  "vues_tiktok_par_jour": 632.5,
-  "vues_youtube_par_jour": 227.9,
+  "abonnes_tiktok_par_jour": 0.3,
+  "vues_par_jour": 795.7,
+  "vues_tiktok_par_jour": 624.6,
+  "vues_youtube_par_jour": 223.8,
   "live": {
    "objectif": 50,
    "abonnes_actuels": 7,
    "restants": 43,
-   "abonnes_par_jour": 0.304,
-   "date_estimee": "20/05/2027",
-   "jours_estimes": 141.5,
+   "abonnes_par_jour": 0.3,
+   "date_estimee": "22/05/2027",
+   "jours_estimes": 143.5,
    "atteint": false,
-   "explication": "Rythme réel : (7 − 6) abonnés / 3,29 jours = 0,304 abonné/jour. Il reste 43 abonnés pour atteindre 50, soit 141,5 jours à ce rythme, vers le 20/05/2027."
+   "explication": "Rythme réel : (7 − 6) abonnés / 3,34 jours = 0,300 abonné/jour. Il reste 43 abonnés pour atteindre 50, soit 143,5 jours à ce rythme, vers le 22/05/2027."
   },
   "gains": {
    "actuel_usd": 0,
@@ -717,9 +717,9 @@
     "plateforme": "TikTok",
     "campagne": "GTA 6 x Foltyn",
     "vues": 311,
-    "vues_par_jour": 125.58,
-    "jours_vers_seuil": 156.8,
-    "date_seuil": "05/06/2027",
+    "vues_par_jour": 123.24,
+    "jours_vers_seuil": 159.8,
+    "date_seuil": "08/06/2027",
     "gain_actuel_usd": 0.0,
     "gain_projete_30j_usd": 0.0
    },
@@ -729,9 +729,9 @@
      "plateforme": "TikTok",
      "campagne": "GTA 6 x Foltyn",
      "vues": 310,
-     "vues_par_jour": 93.57,
-     "jours_vers_seuil": 210.4,
-     "date_seuil": "28/07/2027",
+     "vues_par_jour": 92.27,
+     "jours_vers_seuil": 213.4,
+     "date_seuil": "31/07/2027",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     },
@@ -740,9 +740,9 @@
      "plateforme": "YouTube",
      "campagne": "GTA 6 x Foltyn",
      "vues": 2,
-     "vues_par_jour": 0.61,
-     "jours_vers_seuil": 32914.4,
-     "date_seuil": "10/02/2117",
+     "vues_par_jour": 0.6,
+     "jours_vers_seuil": 33377.3,
+     "date_seuil": "19/05/2118",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     },
@@ -751,9 +751,9 @@
      "plateforme": "TikTok",
      "campagne": "GTA 6 x Foltyn",
      "vues": 224,
-     "vues_par_jour": 67.74,
-     "jours_vers_seuil": 291.9,
-     "date_seuil": "18/10/2027",
+     "vues_par_jour": 66.81,
+     "jours_vers_seuil": 296.0,
+     "date_seuil": "22/10/2027",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     },
@@ -762,9 +762,9 @@
      "plateforme": "YouTube",
      "campagne": "GTA 6 x Foltyn",
      "vues": 76,
-     "vues_par_jour": 27.3,
-     "jours_vers_seuil": 729.7,
-     "date_seuil": "29/12/2028",
+     "vues_par_jour": 26.86,
+     "jours_vers_seuil": 741.9,
+     "date_seuil": "10/01/2029",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     },
@@ -773,9 +773,9 @@
      "plateforme": "TikTok",
      "campagne": "CAYLUS GTA 6",
      "vues": 347,
-     "vues_par_jour": 105.41,
-     "jours_vers_seuil": 186.4,
-     "date_seuil": "04/07/2027",
+     "vues_par_jour": 103.95,
+     "jours_vers_seuil": 189.1,
+     "date_seuil": "07/07/2027",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     },
@@ -784,9 +784,9 @@
      "plateforme": "TikTok",
      "campagne": "GTA 6 x Foltyn",
      "vues": 179,
-     "vues_par_jour": 56.34,
-     "jours_vers_seuil": 351.8,
-     "date_seuil": "17/12/2027",
+     "vues_par_jour": 55.53,
+     "jours_vers_seuil": 356.9,
+     "date_seuil": "22/12/2027",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     },
@@ -795,24 +795,24 @@
      "plateforme": "TikTok",
      "campagne": "GTA 6 x Foltyn",
      "vues": 311,
-     "vues_par_jour": 125.58,
-     "jours_vers_seuil": 156.8,
-     "date_seuil": "05/06/2027",
+     "vues_par_jour": 123.24,
+     "jours_vers_seuil": 159.8,
+     "date_seuil": "08/06/2027",
      "gain_actuel_usd": 0.0,
      "gain_projete_30j_usd": 0.0
     }
    ],
-   "explication": "Seuil Content Rewards : 20000 vues (paiement minimum 30 $ à 1 50 $/1 000 vues). Gain = vues/1000 × 1 50 × (1 − 0 10). Vidéo campagne la plus proche du seuil : foltyn_004 (TikTok) avec 311 vues et 125,58 vues/jour mesurées. À ce rythme, seuil vers le 05/06/2027 (156,8 jours)."
+   "explication": "Seuil Content Rewards : 20000 vues (paiement minimum 30 $ à 1 50 $/1 000 vues). Gain = vues/1000 × 1 50 × (1 − 0 10). Vidéo campagne la plus proche du seuil : foltyn_004 (TikTok) avec 311 vues et 123,24 vues/jour mesurées. À ce rythme, seuil vers le 08/06/2027 (159,8 jours)."
   },
   "explications": {
-   "abonnes": "Rythme réel : (7 − 6) abonnés / 3,29 jours = 0,304 abonné/jour. Il reste 43 abonnés pour atteindre 50, soit 141,5 jours à ce rythme, vers le 20/05/2027.",
-   "vues": "Rythme mesuré uniquement sur les vidéos présentes dans deux relevés consécutifs (52 paires, 3,29 jours cumulés) : delta réel 2653 vues, soit 805,9 vues/jour. Les vidéos nouvellement découvertes ne sont pas comptées comme de la croissance.",
-   "gains": "Seuil Content Rewards : 20000 vues (paiement minimum 30 $ à 1 50 $/1 000 vues). Gain = vues/1000 × 1 50 × (1 − 0 10). Vidéo campagne la plus proche du seuil : foltyn_004 (TikTok) avec 311 vues et 125,58 vues/jour mesurées. À ce rythme, seuil vers le 05/06/2027 (156,8 jours).",
+   "abonnes": "Rythme réel : (7 − 6) abonnés / 3,34 jours = 0,300 abonné/jour. Il reste 43 abonnés pour atteindre 50, soit 143,5 jours à ce rythme, vers le 22/05/2027.",
+   "vues": "Rythme mesuré uniquement sur les vidéos présentes dans deux relevés consécutifs (53 paires, 3,34 jours cumulés) : delta réel 2656 vues, soit 795,7 vues/jour. Les vidéos nouvellement découvertes ne sont pas comptées comme de la croissance.",
+   "gains": "Seuil Content Rewards : 20000 vues (paiement minimum 30 $ à 1 50 $/1 000 vues). Gain = vues/1000 × 1 50 × (1 − 0 10). Vidéo campagne la plus proche du seuil : foltyn_004 (TikTok) avec 311 vues et 123,24 vues/jour mesurées. À ce rythme, seuil vers le 08/06/2027 (159,8 jours).",
    "methode": "Chaque rythme = (valeur finale − valeur initiale) / durée réelle entre le premier et le dernier relevé numérique de stats_history.json. Les prévisions s'arrêtent si l'historique est trop court ou si le rythme n'est pas positif."
   },
   "historique_points": {
-   "abonnes_tiktok": 46,
-   "vues_paires": 52
+   "abonnes_tiktok": 47,
+   "vues_paires": 53
   }
  },
  "plan2027": {
@@ -1214,6 +1214,13 @@
    "t": "30/12/2026 07:22",
    "ts": "2026-12-30T07:22:34+07:00",
    "vues": 4048,
+   "abonnes_tiktok": 7,
+   "abonnes_youtube": 1
+  },
+  {
+   "t": "30/12/2026 08:29",
+   "ts": "2026-12-30T08:29:14+07:00",
+   "vues": 4051,
    "abonnes_tiktok": 7,
    "abonnes_youtube": 1
   }
